@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "kO+QgxZB9/4=",
+  "success": true,
+  "projectFilePath": "/home/christopher/byu/cse325/w03/w03_assignments/BlazingPizzaSite/BlazingPizzaSite.csproj",
+  "expectedPackageFiles": [
+    "/home/christopher/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.7/microsoft.aspnetcore.app.internal.assets.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
